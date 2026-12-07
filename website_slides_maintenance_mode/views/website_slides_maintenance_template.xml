@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="slides_maintenance_template" name="eLearning maintenance page">
+        <t t-call="website.layout">
+            <t t-set="additional_title">Courses</t>
+            <div id="wrap">
+                <div class="container">
+                    <!-- A div, not h1: the Html message contains block elements (p) -->
+                    <div class="h1 my-5 text-center" role="heading" aria-level="1">
+                        <t t-out="maintenance_text">
+                            Courses are temporarily unavailable. Try again later.
+                        </t>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>
