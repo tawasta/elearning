@@ -1,0 +1,26 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* website_slides_maintenance_mode
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 00:00+0000\n"
+"PO-Revision-Date: 2026-12-07 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: website_slides_maintenance_mode
+#: model_terms:ir.ui.view,arch_db:website_slides_maintenance_mode.slides_maintenance_template
+msgid "Courses"
+msgstr "Kurssit"
+
+#. module: website_slides_maintenance_mode
+#: model_terms:ir.ui.view,arch_db:website_slides_maintenance_mode.slides_maintenance_template
+msgid "Courses are temporarily unavailable. Try again later."
+msgstr "Kurssit eivät ole tilapäisesti käytettävissä. Yritä myöhemmin uudelleen."
