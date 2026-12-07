@@ -24,5 +24,6 @@ addon | version | maintainers | summary
 [website_slides_dynamic_progression](website_slides_dynamic_progression/) | 17.0.1.0.0 |  | Require completion of previous slides before accessing new ones
 [website_slides_edu](website_slides_edu/) | 17.0.1.0.0 |  | Website Slides Edu
 [website_slides_invite_sender_from_email_template](website_slides_invite_sender_from_email_template/) | 17.0.1.0.0 |  | Use the mail template's 'From' address for course invitation and enrollment emails
+[website_slides_maintenance_mode](website_slides_maintenance_mode/) | 17.0.1.0.0 |  | Show a maintenance message instead of the eLearning pages
 
 [//]: # (end addons)
